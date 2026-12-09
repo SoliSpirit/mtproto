@@ -16,8 +16,9 @@ This repository provides an always-up-to-date list of free MTProto proxies that 
 - `all_proxies.txt`: distinct connection links from posts up to seven days old, with verified links first. It also includes links that have not been tested.
 
 Example line:
+```
 tg://proxy?server=example.com&port=443&secret=ee00000000000000000000000000000000000000
-
+```
 
 ---
 
@@ -43,6 +44,7 @@ You can also manually paste the proxy link into Telegram's "Data and Storage" se
 If you find this useful, consider giving the repo a ⭐️  
 
 - [English](README.md)
+- [العربية](README_AR.md)
 - [中文](README_CN.md)
 - [Русский](README_RU.md)
 - [فارسی](README_FA.md)
